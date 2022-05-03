@@ -22,7 +22,7 @@ Ele está inserido no ramo do mercado financeiro, onde seus investidores necessi
 
  
 
-## casos de uso
+## Casos de uso
 
 * Manutenção da carteira de ativos (Create, Read, Delete e Update) 
 
