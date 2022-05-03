@@ -23,22 +23,4 @@ Ele está inserido no ramo do mercado financeiro, onde seus investidores necessi
  
 
 ## Casos de uso
-
-* Manutenção da carteira de ativos (Create, Read, Delete e Update) 
-
-* Recomendar ativos similares para pesquisa 
-
-* Geração de alertas de preços de cotações de ativos (Create, Read, Delete e Update) 
-
- 
-
- 
-
-
-## Entidades de domínio
-
-* Ativo(data, preço) 
-
-* Carteira (tempo, Lista de Ativos, Moeda de escolha, Indicadores) 
-
-* Watchlist 
+![](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_4/blob/270eb91e5e25046cfddb4ad1c446d4cf023faf58/images/Caso%20de%20uso%20PSW%20(1).png)
