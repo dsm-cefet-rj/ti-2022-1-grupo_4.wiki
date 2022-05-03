@@ -1,2 +1,2 @@
-# Bem vindo ao Atlas Financeiro
+# Bem vindo a Wiki do Atlas Financeiro
 
