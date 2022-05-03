@@ -1,16 +1,16 @@
 # atlasfinanceiro.com 
 
-### Propósito: 
+## Propósito 
 A ideia é que o usuário encontre, de forma simplificada, informações diversas relacionadas ao mundo financeiro como informações sobre ativos da bolsa de valores brasileira (ações, Fundos Imobiliários) e informações sobre a economia nacional e mundial (indicadores macroeconômicos, ETFs e índices negociados em bolsa). 
 
  
 
-### Business case:
+## Business case
 
 Ele está inserido no ramo do mercado financeiro, onde seus investidores necessitam de dados e informações úteis no processo de tomada de decisão acerca dos seus investimentos. Com isso em mente, o site Atlas financeiro visa munir o cliente de informações para que ele esteja melhor informado na hora de investir. 
 
  
-### Principais processos de negócio:
+## Principais processos de negócio
 
 * Gerar informações detalhadas de histórico de cotações 
 
@@ -22,7 +22,7 @@ Ele está inserido no ramo do mercado financeiro, onde seus investidores necessi
 
  
 
-### casos de uso:
+## casos de uso
 
 * Manutenção da carteira de ativos (Create, Read, Delete e Update) 
 
@@ -35,7 +35,7 @@ Ele está inserido no ramo do mercado financeiro, onde seus investidores necessi
  
 
 
-### Entidades de domínio:
+## Entidades de domínio
 
 * Ativo(data, preço) 
 
